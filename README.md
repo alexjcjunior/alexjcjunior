@@ -19,4 +19,4 @@ I'm an IT professional with a background in infrastructure, networking and techn
 I'm developing hands-on infrastructure and reliability projects to strengthen my cloud-native engineering skills. Projects and documentation will be added here as they are completed.
 
 ### 🔗 Connect With Me
-- LinkedIn: https://www.linkedin.com/in/alex-campos-99777b190/
+- LinkedIn: https://www.linkedin.com/in/alex-campos-junior
